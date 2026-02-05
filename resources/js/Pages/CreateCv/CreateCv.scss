@@ -1,0 +1,40 @@
+.create_cv_content{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+
+  .left{
+    width: 350px;
+  }
+  .right{
+    width: calc(100% - 370px);
+
+    .pdf_preview{
+      background: #eceff3;
+      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: center;
+      overflow: auto;
+      padding: 20px;
+
+      .page-frame{
+        width: 210mm;
+        height: 297mm;
+        border: 1px solid #cfd4dc;
+        background: #fff;
+        box-shadow:
+          0 1px 2px rgba(16, 24, 40, 0.08),
+          0 10px 30px rgba(16, 24, 40, 0.15);
+        zoom: 0.7;
+        transform-origin: top center;
+        display: block;
+        overflow: hidden;
+        *{
+          box-sizing: initial !important;
+        }
+      }
+    }
+  }
+}

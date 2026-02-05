@@ -1,3 +1,4 @@
+import './AuthenticatedLayout.scss';
 import ApplicationLogo from '@/Components/ApplicationLogo';
 import Dropdown from '@/Components/Dropdown';
 import NavLink from '@/Components/NavLink';
@@ -170,7 +171,7 @@ export default function AuthenticatedLayout({ header, children }) {
                 </header>
             )}
 
-            <main>{children}</main>
+            <main className='content'>{children}</main>
         </div>
     );
 }
